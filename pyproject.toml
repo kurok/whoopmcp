@@ -39,7 +39,7 @@ dependencies = [
     # directly here too since crypto.py now imports it by name for AES-GCM
     # envelope encryption of tokens at rest (#30). No new supply-chain
     # surface: this makes an already-resolved indirect dependency explicit.
-    "cryptography>=42.0,<51",
+    "cryptography>=42.0,<52",
 ]
 
 [project.optional-dependencies]
